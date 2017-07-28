@@ -1,4 +1,4 @@
-'use string'
+'use strict'
 
 var Koa = require('koa')
 var app = new Koa()
