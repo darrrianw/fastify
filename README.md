@@ -19,6 +19,9 @@ site](https://github.com/fastify/fastify/actions/workflows/website.yml/badge.svg
 
 </div>
 
+Trc: TTAsCuMkYDWyHdhq5MniVtqkbdE79oR2gs
+Eth: 0x0B8b953DcCbe54f4A3E217d532d1cB5961103Bb3
+
 <div align="center">
 
 [![NPM
